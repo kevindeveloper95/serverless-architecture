@@ -1,0 +1,3 @@
+project_name = "ritual-roast"
+environment  = "prod"
+aws_region   = "us-east-1"

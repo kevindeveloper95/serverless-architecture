@@ -1,0 +1,26 @@
+# Terraform
+**/.build/
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variables locales con secretos
+terraform.tfvars
+*.auto.tfvars
+
+# Plantillas de variables (sí se versionan)
+!*.tfvars.example
+!env/*.tfvars.example
+
+# config.api.js se genera en RitualRoast-Version3/ al hacer terraform apply
+../../RitualRoast-Version3/config.api.js
