@@ -1,0 +1,46 @@
+# --- Terraform (global) ---
+**/.terraform/
+**/.build/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variables locales (pueden contener datos sensibles)
+terraform.tfvars
+*.auto.tfvars
+!*.tfvars.example
+!**/env/*.tfvars.example
+
+# Generado por Terraform en apply (contiene URL real del API Gateway)
+RitualRoast-Version3/config.api.js
+
+# --- Credenciales y secretos ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials
+.aws/credentials
+secrets.tfvars
+
+# --- SO / IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log

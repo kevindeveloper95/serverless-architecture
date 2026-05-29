@@ -1,26 +1,5 @@
-# Terraform
-**/.build/
-.terraform/
-.terraform.lock.hcl
-*.tfstate
-*.tfstate.*
-*.tfstate.backup
-crash.log
-crash.*.log
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
-.terraformrc
-terraform.rc
+# Hereda reglas globales desde /.gitignore
+# Reglas específicas de este directorio:
 
-# Variables locales con secretos
-terraform.tfvars
-*.auto.tfvars
-
-# Plantillas de variables (sí se versionan)
-!*.tfvars.example
-!env/*.tfvars.example
-
-# config.api.js se genera en RitualRoast-Version3/ al hacer terraform apply
-../../RitualRoast-Version3/config.api.js
+# Lock file: SÍ debe versionarse (reproducibilidad de providers).
+# No lo ignores aquí.
